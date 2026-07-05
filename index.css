@@ -1,0 +1,74 @@
+body{
+    width: 1080px;
+    margin: 0 auto;
+}
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: antiquewhite;
+    width: 100%;
+}
+header ul{
+    display: flex;
+    padding: 0;
+
+    justify-content:space-between;
+}
+header li{
+    list-style: none;
+    font-size: 20px;
+    font-weight: bold;
+    margin-left: 60px;
+
+}
+header li:hover{
+    opacity: 0.5;
+}
+
+footer{
+    text-align: center;
+    background-color: antiquewhite;
+}
+.header_img{
+    width: 70px;
+    height: 70px;
+}
+main img{
+    float: left;
+    width: 376px;
+
+}
+.mein_ul{
+    background-color: rgb(252, 236, 215);
+    height: 476px;
+    font-size: 40px;
+    font-weight: lighter !important;
+}
+
+
+main{
+    height: 500px;
+}
+.skuratti{
+    justify-content:space-around;
+    display: flex;
+
+}
+.kakusyuu table{
+    width: 1080px;
+    height: 500px;
+    
+}
+.th_kakusyuu{
+    font-size: 150%;
+    color: rgb(255, 255, 255);
+    background-color: rgb(30, 95, 95);
+}
+.img67{
+    
+    padding-left:450px;
+    width: 600px;
+    height: 300px;
+
+}
